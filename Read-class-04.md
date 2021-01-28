@@ -1,0 +1,3 @@
+   IT sure does love it's flow charts. I love the practice of writing down everything that you did for the future so you or someone else have a better idea of what to do next they encounter a similar. It makes sense why you had us write down all the step we did in todays lab. The article we read made the process for attacking a problem formulaic in the best. It also makes the most sense. Start with info gathering, questioning the costumer and looking at the machine yourself. Building theories before testing them out. Starting with the obvious and working from there. Also making sure that you at least look into ways to prevent the same problem happening again is wise. I guess that comes down to the more your know your machine the better.
+
+   
