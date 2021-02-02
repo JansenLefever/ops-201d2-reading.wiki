@@ -1,0 +1,3 @@
+    I'm looking forward to getting into powershell. It sounds like a very power tool. I also find the difference in coding styles fascinating. I guess I though all languages did the same thing. The difference of building something rather than doing is powerful. Though I'm still a little unclear about the difference between pushing strings and pushing objects. 
+
+   Powershell attacks sounds like the evolution of hacking. It looks like it still needs a bit of social engineering to make it happen. I didn't know it was becoming such a common way to hack companies. The fact that hackers can get into your system without leaving a trace is frustrating. I guess this means finding new ways to get ahead.      
