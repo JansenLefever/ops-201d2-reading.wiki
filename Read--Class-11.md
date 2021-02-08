@@ -1,0 +1,4 @@
+    I'm saving this article. This will 100% come in handy later. It's good to know that if you catch a failing ssd in time you can prevent complete data lost. Plus, knowing a few tricks like power cycling and updating the firmware can be easy enough fixes. Though like they said, it's best not let yourself het into this position in the first place. My though was to have another ssd set to up as a emergency baseline. Something you back up important data on and can be swapped out at the ready. That and downloading software to monitor it just uncase. 
+
+   I love the name Darik's boot and nuke. Says what it does on the tint. I can imagine in a security setting if you were trying to get rid of info you didn't want people to get their hands on this would a effective way to get rid of it. Or if a super infected computer this would a good way to just nuke the whole so you could start new. I'm sure we'll be nuking VM's in class. Sounds fun.
+     
