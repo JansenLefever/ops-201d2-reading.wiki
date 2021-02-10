@@ -1,0 +1,3 @@
+   It's cool to be getting into cleaning up malware. I remember getting a virus as a teenager and not really having any idea what do to about it. The solution was usually "grab your nerd friend and ask them for help." Now I'm the nerd friend. 
+
+   I wasn't aware of the fact that there were two types of anti virus. Makes sense that they would do two different things. I remember safe mode being a thing but never knew what it did. I like to thing that if you play your cards right you might be able to save yourself from having to reinstall Windows or any other OS for that matter.    
